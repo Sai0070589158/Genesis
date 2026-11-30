@@ -1,23 +1,21 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Virtual Environment
+.venv/
 venv/
-
-# Environment variables
-backend/.env
 .env
-
-# VS Code
-.vscode/
-
-# macOS
-.DS_Store
-
-# Build output
-generated_projects/
-
-# Python cache
 .pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Generated output
+generated_projects/
+*.zip
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
